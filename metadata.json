@@ -1,0 +1,6 @@
+{
+  "name": "SMARTVILLAGE",
+  "description": "Connecting People, Empowering Villages, Building a Smarter Future. Indian public-service platform founded by Chandru Lamani with agriculture, education, jobs, government schemes, calculators, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
